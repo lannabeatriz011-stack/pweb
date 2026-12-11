@@ -1,9 +1,139 @@
-<!DOCTYPE html><html lang="pt-br"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Annastube</title><style>*{box-sizing:border-box}body{background:#f2f2f2;font-family:Arial,sans-serif;margin:12px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}h1{font-size:22px;margin:0}form{display:flex;gap:6px}input{width:200px;padding:8px 12px;border:1px solid #999;border-radius:20px;outline:none}button{padding:8px 14px;border:none;border-radius:20px;background:#222;color:#fff;cursor:pointer}.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.video img,.video iframe{width:100%;height:118px;object-fit:cover;display:block;border:none;border-radius:8px}.video h3{font-size:14px;margin:7px 0 3px}.video p{color:#555;font-size:12px;margin:0}footer{text-align:center;margin-top:25px;color:#555;font-size:12px}@media(max-width:680px){header{flex-wrap:wrap}form,input{width:100%}.video img,.video iframe{height:auto;aspect-ratio:16/9}}</style></head><body><header><h1>▶ Annastube</h1><form action="https://youtube.com" method="get" target="_blank"><input type="search" name="search_query" placeholder="Pesquisar vídeos..."><button>Buscar</button></form></header><main><div class="videos">
-<div class="video"><img src="https://youtu.be/RMmGQNNl164?si=K_cyGnC1osaKl1dc"><h3>Stranger Things</h3><p>Uma série cheia de mistérios e aventuras.</p></div>
-<div class="video"><img src="https://tmdb.org"><h3>Maze Runner: Correr ou Morrer</h3><p>Uma aventura em um lugar misterioso.</p></div>
-<div class="video"><img src="https://ytimg.com"><h3>Ben e Holly - O Grande Jantar</h3><p>Babá Plum tenta preparar um jantar moderno para a realeza no Pequeno Reino.</p></div>
-<div class="video"><img src="https://ytimg.com"><h3>Turma da Mônica - Aniversário da Magali</h3><p>Uma maratona especial cheia de confusões e muita comida.</p></div>
-<div class="video"><img src="https://ytimg.com"><h3>Pingu como Cozinheiro</h3><p>Pingu e sua irmã tentam cozinhar sozinhos em casa.</p></div>
-<div class="video"><img src="https://ytimg.com"><h3>Pingu - Temporada 1 (Episódio 1)</h3><p>Conheça as primeiras aventuras do pinguim mais famoso da TV.</p></div>
-<div class="video"><img src="https://ytimg.com"><h3>A Pantera Cor-de-Rosa e Amigos</h3><p>Uma compilação divertida com várias confusões da Pantera.</p></div>
-</div></main><footer>© 2026 Annastube - Todos os direitos reservados.</footer></body></html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annastube</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f2f2f2;
+      font-family: Arial, sans-serif;
+      margin: 12px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+    form {
+      display: flex;
+      gap: 6px;
+    }
+    input {
+      width: 200px;
+      padding: 8px 12px;
+      border: 1px solid #999;
+      border-radius: 20px;
+      outline: none;
+    }
+    button {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 20px;
+      background: #222;
+      color: #fff;
+      cursor: pointer;
+    }
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .video img,
+    .video iframe {
+      width: 100%;
+      height: 118px;
+      object-fit: cover;
+      display: block;
+      border: none;
+      border-radius: 8px;
+      background: #ccc;
+    }
+    .video h3 {
+      font-size: 14px;
+      margin: 7px 0 3px;
+    }
+    .video p {
+      color: #555;
+      font-size: 12px;
+      margin: 0;
+    }
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      color: #555;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>▶ Annastube</h1>
+    <form action="https://youtube.com" method="get" target="_blank">
+      <input type="search" name="search_query" placeholder="Pesquisar vídeos...">
+      <button type="submit">Buscar</button>
+    </form>
+  </header>
+
+  <main>
+    <div class="videos">
+      <div class="video">
+        <!-- Thumbnail gerada a partir do ID do vídeo RMmGQNNl164 -->
+        <img src="https://ytimg.com" alt="Stranger Things">
+        <h3>Stranger Things</h3>
+        <p>Uma série cheia de mistérios e aventuras.</p>
+      </div>
+
+      <div class="video">
+        <!-- Substitua o src pelo link direto da imagem (.jpg ou .png) -->
+        <img src="https://placeholder.com" alt="Maze Runner: Correr ou Morrer">
+        <h3>Maze Runner: Correr ou Morrer</h3>
+        <p>Uma aventura em um lugar misterioso.</p>
+      </div>
+
+      <div class="video">
+        <img src="https://placeholder.com" alt="Ben e Holly - O Grande Jantar">
+        <h3>Ben e Holly - O Grande Jantar</h3>
+        <p>Babá Plum tenta preparar um jantar moderno para a realeza no Pequeno Reino.</p>
+      </div>
+
+      <div class="video">
+        <img src="https://placeholder.com" alt="Turma da Mônica - Aniversário da Magali">
+        <h3>Turma da Mônica - Aniversário da Magali</h3>
+        <p>Uma maratona especial cheia de confusões e muita comida.</p>
+      </div>
+
+      <div class="video">
+        <img src="https://placeholder.com" alt="Pingu como Cozinheiro">
+        <h3>Pingu como Cozinheiro</h3>
+        <p>Pingu e sua irmã tentam cozinhar sozinhos em casa.</p>
+      </div>
+
+      <div class="video">
+        <img src="https://placeholder.com" alt="Pingu - Temporada 1 (Episódio 1)">
+        <h3>Pingu - Temporada 1 (Episódio 1)</h3>
+        <p>Conheça as primeiras aventuras do pinguim mais famoso da TV.</p>
+      </div>
+
+      <div class="video">
+        <img src="https://placeholder.com" alt="A Pantera Cor-de-Rosa e Amigos">
+        <h3>A Pantera Cor-de-Rosa e Amigos</h3>
+        <p>Uma compilação divertida com várias confusões da Pantera.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Annastube - Todos os direitos reservados.</footer>
+
+</body>
+</html>
