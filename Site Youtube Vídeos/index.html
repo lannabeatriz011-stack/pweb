@@ -1,1 +1,229 @@
-                                                                                                                                                                                                                                                                      
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annastube</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 0;
+        }
+
+        form {
+            display: flex;
+            gap: 8px;
+        }
+
+        input {
+            width: 260px;
+            padding: 11px 15px;
+            border: 1px solid #999;
+            border-radius: 20px;
+            outline: none;
+        }
+
+        button {
+            padding: 11px 18px;
+            border: none;
+            border-radius: 20px;
+            background-color: #222;
+            color: white;
+            cursor: pointer;
+        }
+
+        .videos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .video {
+            width: 100%;
+        }
+
+        details summary {
+            list-style: none;
+            cursor: pointer;
+        }
+
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .video img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 170px;
+            border: none;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .video h3 {
+            font-size: 17px;
+            margin: 10px 0 5px;
+        }
+
+        .video p {
+            color: #555;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #555;
+            font-size: 13px;
+        }
+
+        @media (max-width: 680px) {
+            header {
+                flex-wrap: wrap;
+            }
+
+            form, input {
+                width: 100%;
+            }
+
+            .video img,
+            .video iframe {
+                height: auto;
+                aspect-ratio: 16 / 9;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>▶ Annastube</h1>
+        <form action="https://youtube.com" method="get" target="_blank">
+            <input type="search" name="search_query" placeholder="Pesquisar vídeos...">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <main>
+        <div class="videos">
+
+            <!-- Vídeo 1: Stranger Things -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://tmdb.org" alt="Stranger Things">
+                        <h3>Stranger Things</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Stranger Things" allowfullscreen></iframe>
+                </details>
+                <p>Uma série cheia de mistérios e aventuras.</p>
+            </div>
+
+            <!-- Vídeo 2: Maze Runner -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://tmdb.org" alt="Maze Runner">
+                        <h3>Maze Runner: Correr ou Morrer</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Maze Runner" allowfullscreen></iframe>
+                </details>
+                <p>Uma aventura em um lugar misterioso.</p>
+            </div>
+
+            <!-- Vídeo 3: Ben e Holly -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://ytimg.com" alt="Ben e Holly - O Grande Jantar">
+                        <h3>Ben e Holly - O Grande Jantar</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Ben e Holly" allowfullscreen></iframe>
+                </details>
+                <p>Babá Plum tenta preparar um jantar moderno para a realeza no Pequeno Reino.</p>
+            </div>
+
+            <!-- Vídeo 4: Turma da Mônica -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://ytimg.com" alt="Maratona de aniversário da Magali">
+                        <h3>Turma da Mônica - Aniversário da Magali</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Turma da Mônica" allowfullscreen></iframe>
+                </details>
+                <p>Uma maratona especial cheia de confusões e muita comida.</p>
+            </div>
+
+            <!-- Vídeo 5: Pingu Cozinheiro -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://ytimg.com" alt="Pingu como Cozinheiro">
+                        <h3>Pingu como Cozinheiro</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Pingu como Cozinheiro" allowfullscreen></iframe>
+                </details>
+                <p>Pingu e sua irmã tentam cozinhar sozinhos em casa.</p>
+            </div>
+
+            <!-- Vídeo 6: Pingu Episódio 01 -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://ytimg.com" alt="Pingu Temporada 1 Episódio 1">
+                        <h3>Pingu - Temporada 1 (Episódio 1)</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="Pingu Episódio 1" allowfullscreen></iframe>
+                </details>
+                <p>Conheça as primeiras aventuras do pinguim mais famoso da TV.</p>
+            </div>
+
+            <!-- Vídeo 7: A Pantera Cor-de-Rosa -->
+            <div class="video">
+                <details>
+                    <summary>
+                        <img src="https://ytimg.com" alt="A Pantera Cor-de-Rosa">
+                        <h3>A Pantera Cor-de-Rosa e Amigos</h3>
+                    </summary>
+                    <iframe src="https://youtube.com" title="A Pantera Cor-de-Rosa" allowfullscreen></iframe>
+                </details>
+                <p>Uma compilação divertida com várias confusões da Pantera.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        © 2026 Annastube - Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>                                                                                                                                                                                                                                                                      
