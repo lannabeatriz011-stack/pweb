@@ -4,138 +4,84 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Annastube</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      background: #f2f2f2;
-      font-family: Arial, sans-serif;
-      margin: 12px;
-    }
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-    h1 {
-      font-size: 22px;
-      margin: 0;
-    }
-    form {
-      display: flex;
-      gap: 6px;
-    }
-    input {
-      width: 200px;
-      padding: 8px 12px;
-      border: 1px solid #999;
-      border-radius: 20px;
-      outline: none;
-    }
-    button {
-      padding: 8px 14px;
-      border: none;
-      border-radius: 20px;
-      background: #222;
-      color: #fff;
-      cursor: pointer;
-    }
-    .videos {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 14px;
-    }
-    .video img,
-    .video iframe {
-      width: 100%;
-      height: 118px;
-      object-fit: cover;
-      display: block;
-      border: none;
-      border-radius: 8px;
-      background: #ccc;
-    }
-    .video h3 {
-      font-size: 14px;
-      margin: 7px 0 3px;
-    }
-    .video p {
-      color: #555;
-      font-size: 12px;
-      margin: 0;
-    }
-    footer {
-      text-align: center;
-      margin-top: 25px;
-      color: #555;
-      font-size: 12px;
-    }
-  </style>
 </head>
-<body>
+<body bgcolor="#f2f2f2">
 
   <header>
-    <h1> Annastube</h1>
-    <form action="https://youtube.com" method="get" target="_blank">
-      <input type="search" name="search_query" placeholder="Pesquisar vídeos...">
-      <button type="submit">Buscar</button>
-    </form>
+    <table width="100%">
+      <tr>
+        <td><h1>Annastube</h1></td>
+        <td align="right">
+          <form action="https://youtube.com" method="get" target="_blank">
+            <input type="search" name="search_query" placeholder="Pesquisar vídeos...">
+            <button type="submit">Buscar</button>
+          </form>
+        </td>
+      </tr>
+    </table>
   </header>
 
+  <hr>
+
   <main>
-    <div class="videos">
-      <div class="video">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/RMmGQNNl164?si=3WmCjZIAauZ4_TF0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Stranger Things</h3>
-        <p>Uma série cheia de mistérios e aventuras.</p>
-      </div>
+    <table width="100%" cellpadding="10">
+      <tr valign="top">
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Stranger Things</h3>
+          <p>Uma série cheia de mistérios e aventuras.</p>
+        </td>
 
-        <h3>Stranger Things</h3>
-        <p>Uma série cheia de mistérios e aventuras.</p>
-      </div>
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Maze Runner: Correr ou Morrer</h3>
+          <p>Uma aventura em um lugar misterioso.</p>
+        </td>
 
-      <div class="video">
-       <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=Hz2T-Oox_fJVWap3&amp;list=PLZMEs2vl809td9MIIhqWFMZeWzuKeJYls" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Maze Runner: Correr ou Morrer</h3>
-        <p>Uma aventura em um lugar misterioso.</p>
-      </div>
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Ben e Holly - O Grande Jantar</h3>
+          <p>Babá Plum tenta preparar um jantar moderno para a realeza no Pequeno Reino.</p>
+        </td>
 
-      <div class="video">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/HqZTYdVKrGE?si=7H8eMXAmVtAJVJSi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Ben e Holly - O Grande Jantar</h3>
-        <p>Babá Plum tenta preparar um jantar moderno para a realeza no Pequeno Reino.</p>
-      </div>
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Turma da Mônica - Aniversário da Magali</h3>
+          <p>Uma maratona especial cheia de confusões e muita comida.</p>
+        </td>
+      </tr>
 
-      <div class="video">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/-3Rl-Z-pf7c?si=jZCAc4JDIioiqFh8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Turma da Mônica - Aniversário da Magali</h3>
-        <p>Uma maratona especial cheia de confusões e muita comida.</p>
-      </div>
+      <tr valign="top">
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Pingu como Cozinheiro</h3>
+          <p>Pingu e sua irmã tentam cozinhar sozinhos em casa.</p>
+        </td>
 
-      <div class="video">
-       <iframe width="560" height="315" src="https://www.youtube.com/embed/Sct5j7Quo54?si=-f70YVVLYNqjvTTP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Pingu como Cozinheiro</h3>
-        <p>Pingu e sua irmã tentam cozinhar sozinhos em casa.</p>
-      </div>
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>Pingu - Temporada 1 (Episódio 1)</h3>
+          <p>Conheça as primeiras aventuras do pinguim mais famoso da TV.</p>
+        </td>
 
-      <div class="video">
-       <iframe width="560" height="315" src="https://www.youtube.com/embed/AHojt5vC1OM?si=5LJtc9p_-GPhRkdp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h3>Pingu - Temporada 1 (Episódio 1)</h3>
-        <p>Conheça as primeiras aventuras do pinguim mais famoso da TV.</p>
-      </div>
+        <td width="25%">
+          <iframe width="100%" height="150" src="https://youtube.com" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+          <h3>A Pantera Cor-de-Rosa e Amigos</h3>
+          <p>Uma compilação divertida com várias confusões da Pantera.</p>
+        </td>
 
-      <div class="video">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/yGGI_ax0P6s?si=jdURZy3xwBqQsCQv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> <alt="A Pantera Cor-de-Rosa e Amigos">
-        <h3>A Pantera Cor-de-Rosa e Amigos</h3>
-        <p>Uma compilação divertida com várias confusões da Pantera.</p>
-      </div>
-    </div>
+        <td width="25%"></td>
+      </tr>
+    </table>
   </main>
 
-  <footer>© 2026 Annastube - Todos os direitos reservados.</footer>
+  <hr>
+
+  <footer>
+    <center>
+      <p>© 2026 Annastube - Todos os direitos reservados.</p>
+    </center>
+  </footer>
 
 </body>
 </html>
